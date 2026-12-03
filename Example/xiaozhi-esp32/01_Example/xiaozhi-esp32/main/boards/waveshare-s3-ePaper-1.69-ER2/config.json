@@ -1,9 +1,0 @@
-{
-    "target": "esp32s3",
-    "builds": [
-        {
-            "name": "waveshare-s3-ePaper-1.69-ER2",
-            "sdkconfig_append": []
-        }
-    ]
-}

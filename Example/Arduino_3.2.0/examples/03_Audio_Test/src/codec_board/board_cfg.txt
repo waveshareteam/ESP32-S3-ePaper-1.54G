@@ -1,5 +1,0 @@
-Board: S3_ePaper_1_69
-i2c: {sda: 18, scl: 17}
-i2s: {bclk: 42, ws: 45, dout: 41, din: 40, mclk: 39}
-out: {codec: ES8311, pa: 46, use_mclk: 1, pa_gain: 6}
-in: {codec: ES7210}
