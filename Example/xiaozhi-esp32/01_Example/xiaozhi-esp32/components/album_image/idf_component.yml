@@ -1,0 +1,2 @@
+dependencies:
+  espressif/libpng: "1.6.55"

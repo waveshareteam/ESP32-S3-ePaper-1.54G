@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html data-bs-theme="light" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP32-S3-ePaper-1.69-ER2</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="styles.min.css">
+</head>
+<body data-network-mode="AP">
+<main class="container-fluid p-3 p-md-4">
+    <header class="page-header mb-4">
+        <h1 class="fs-4 fw-bold mb-0" data-i18n="heading">ESP32-S3-ePaper-1.69-ER2</h1>
+        <button id="Language_Button" type="button" class="btn btn-outline-success" aria-label="Switch to Chinese">中文</button>
+    </header>
+    <div class="d-flex flex-wrap justify-content-between gap-3 mb-3">
+        <div class="d-flex flex-wrap gap-2">
+            <button class="btn btn-success" id="Input_Button" type="button" data-i18n="choose">Choose image</button>
+            <button class="btn btn-success" id="InputRotate_Button" type="button">Rotate input: 0°</button>
+            <button class="btn btn-success" id="OutputRotate_Button" type="button">Rotate output: 0°</button>
+        </div>
+        <div class="d-flex flex-wrap gap-2 align-items-center">
+            <span data-i18n="networkMode">Network mode after restart:</span>
+            <div class="btn-group">
+                <a href="#" data-mode="AP" class="btn btn-outline-success active">AP</a>
+                <a href="#" data-mode="STA" class="btn btn-outline-success">STA</a>
+            </div>
+            <button class="btn btn-success" id="Send_Button" type="button" data-i18n="send" disabled>Send to display</button>
+        </div>
+    </div>
+    <p id="Status_Text" role="status" aria-live="polite" class="text-center my-3">Choose an image. It will be resized to 400×400 and converted to six colors.</p>
+    <div id="tips" class="small text-secondary text-center mb-4">
+        <div id="tips-AP" data-i18n="apTip">The mode is saved after a successful transfer and refresh, and takes effect after restart. AP: connect to esp_network (password: 1234567890), then open http://192.168.4.1/index.html.</div>
+        <div id="tips-STA" class="d-none" data-i18n="staTip">STA: configure Wi-Fi in Xiaozhi mode first. After a successful transfer, restart and connect to the same router. Open http://esp32-s3-photopainter-1-69e.local/index.html. Failed connections fall back to AP. Double-click BOOT to restore AP.</div>
+    </div>
+    <input type="file" class="d-none" id="File_Input" accept="image/*">
+    <div class="row g-3">
+        <section class="col-12 col-lg-6">
+            <div class="preview-card">
+                <h2 class="fs-5" data-i18n="inputTitle">Input preview · original colors</h2>
+
+                <div class="preview-image"><img src="placeholder.svg" id="Image_Input" alt="Input preview · original colors"></div>
+            </div>
+        </section>
+        <section class="col-12 col-lg-6">
+            <div class="preview-card">
+                <h2 class="fs-5" data-i18n="outputTitle">Output preview · six colors</h2>
+
+                <div class="preview-image"><img src="placeholder.svg" id="Image_Processed" alt="Output preview · six colors"></div>
+            </div>
+        </section>
+    </div>
+</main>
+<script src="bootstrap.min.js"></script>
+<script src="script.min.js"></script>
+</body>
+</html>

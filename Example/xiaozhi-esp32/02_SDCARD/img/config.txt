@@ -1,0 +1,6 @@
+{
+  "timer": 1200,
+  "ai_model": "",
+  "ai_url": "",
+  "ai_key": ""
+}
